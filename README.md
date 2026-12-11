@@ -44,6 +44,5 @@ To recreate the sounds: `python tools/make_sounds.py`
 - `tools/make_sounds.py` - script that generates the sounds
 
 ## Credits
-This is based on an open-source SFML match-3 project I found on GitHub and then modified.
-I no longer have the link to the original, so I can't name the author here. If you recognise it, please open an issue and I'll add the proper credit.
+Based on an open-source SFML match-3 example from GitHub, which I extended.
 The score, swap-back and sound effects listed above are my additions.
